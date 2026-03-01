@@ -27,3 +27,23 @@ btn.addEventListener("click", function() {
         }
     }
 })  
+
+password1.addEventListener("click", function() {
+    let textToCopy = this.textContent;
+
+    navigator.clipboard.writeText(textToCopy).then(() => {
+        // Optional: Provide visual feedback to the user
+        console.log('Text copied to clipboard successfully!');
+        alert('Text copied: ' + textToCopy);
+    })
+})
+
+password2.addEventListener("click", function() {
+    let textToCopy = this.textContent;
+
+    navigator.clipboard.writeText(textToCopy).then(() => {
+        // Optional: Provide visual feedback to the user
+        console.log('Text copied to clipboard successfully!');
+        alert('Text copied: ' + textToCopy);
+    })
+})
