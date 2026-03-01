@@ -1,0 +1,83 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=Happy+Monkey&family=Karla:ital,wght@0,200..800;1,200..800&family=Orbitron:wght@400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap');
+
+
+.bckg {
+    box-sizing: border-box;
+    height: 678px;
+    width: 674px;
+    border-width: 64px 62px;
+    border-style: solid; 
+    border-color:#1C1C1C;
+    color: white;
+    background-color: #1F2937;
+    font-family: "Karla", sans-serif;
+    text-align: start;
+    padding-left: 52px;
+    padding-top: 115px;
+    margin: 0 auto;
+}
+
+#green {
+    color: #4ADF86;
+}
+
+h3 {
+    color: #D5D4D8;
+    margin: 0px auto 51px auto;
+}
+
+#generate-btn {
+    background-color: #4ADF86;
+    color: white;
+    border-radius: 10px;
+    width: 191px;
+    height: 42px;
+    font-size: medium;
+    font-weight: bold;
+}
+
+h1{
+    padding-right: 144px;
+}
+
+.input-btn {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 52px;
+}
+
+#input {
+    width: 191px;
+    height: 39px;
+    border: none;
+    border-radius: 10px;
+    background-color: #273549;
+    color: #D5D4D8;
+    text-align: center;
+}
+input::placeholder {
+    color: #D5D4D8;
+    font-family: "Karla", sans-serif;
+    text-align: center;
+}
+
+.bottom {
+    margin-top: 35px;
+    border-top: 2px solid #2F3E53;
+    display: flex;
+    gap: 24px;
+    margin-right: 52px;
+}
+
+#password1, #password2 {
+    height: 39px;
+    width: 211px;
+    background-color: #273549;
+    border-radius: 10px;
+    color: #55F991;
+    margin-top: 35px;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+}
